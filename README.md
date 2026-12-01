@@ -4,7 +4,7 @@ Estudante de **Engenharia de Software no UniCEUB** focado em **desenvolvimento b
 Gosto de construir APIs e sistemas web completos, do banco de dados ao front-end.
 
 🎯 **Buscando estágio em desenvolvimento back-end / full stack**
-📍 Brasília – DF · 💼 [LinkedIn](https://www.linkedin.com/in/renato-moreira-31a53b379/) · ✉️ seuemail@exemplo.com
+📍 Brasília – DF · 💼 [LinkedIn](https://www.linkedin.com/in/renato-moreira-31a53b379/) · ✉️ renato.moreira.faria@gmail.com
 
 ---
 
