@@ -1,109 +1,41 @@
-<div align="center">
+# Olá, eu sou o Renato 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Renato%20Moreira&fontColor=000001&color=0:b3ebf2,100:b3ebf2&fontSize=50&animation=fadeIn"/>
-<p align="center">
-  Estudante de Engenharia de Software • Python Developer in Progress
-</p>
+Estudante de **Engenharia de Software no UniCEUB** focado em **desenvolvimento back-end com Python**.
+Gosto de construir APIs e sistemas web completos, do banco de dados ao front-end.
 
----
-
-## 👨‍💻 Sobre Mim
-
-Sou estudante de Engenharia de Software no UniCeub e atualmente estou focado no desenvolvimento das minhas habilidades em programação através de estudos e projetos práticos.
-
-Tenho interesse em desenvolvimento de software, resolução de problemas, algoritmos e tecnologias que contribuam para a criação de soluções eficientes.
-
-Estou sempre em busca de crescimento profissional e aprendizado contínuo.
+🎯 **Buscando estágio em desenvolvimento back-end / full stack**
+📍 Brasília – DF · 💼 [LinkedIn](https://www.linkedin.com/in/renato-moreira-31a53b379/) · ✉️ seuemail@exemplo.com
 
 ---
 
-## 🚀 Tecnologias
+## 🛠️ Tecnologias
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
-</p>
-
----
-
-## 📚 Atualmente Estudando
-
-* Python
-* Estruturas de Dados
-* Programação Orientada a Objetos
-* Desenvolvimento de Software
-* Git e GitHub
+**Back-end:** Python · Django · Django REST Framework · FastAPI
+**Front-end:** React · JavaScript · HTML · CSS
+**Banco de dados:** SQL (PostgreSQL/MySQL — ajuste)
+**Cloud e ferramentas:** AWS · Git · GitHub · VS Code
 
 ---
 
-## 🎯 Áreas de Interesse
+## 🚀 Projetos em destaque
 
-* Desenvolvimento de Software
-* Programação em Python
-* Engenharia de Software
-* Algoritmos e Estruturas de Dados
-* Desenvolvimento Web
+### 🌊 [Monitoramento Hidrológico](link)
+Sistema full stack para [o que ele monitora / para quem].
+`Python` `Django/FastAPI` `React` `SQL` — **Minha parte:** [back-end, API, modelagem do banco...]
 
----
+### 🔌 [API REST com Django](link)
+API com [autenticação, CRUD, filtros...] seguindo boas práticas REST.
+`Django REST Framework` `SQL`
 
-## 📂 Projetos
+### ☁️ [FastAPI + React na AWS](link)
+Aplicação com back-end em FastAPI e front-end em React, com deploy na AWS.
+`FastAPI` `React` `AWS`
 
-### 📖 Organizador de Estudos
-
-Projeto desenvolvido em Python com foco na organização da rotina de estudos.
-
-### 🌐 Desenvolvimento Web
-
-Atividades e exercícios realizados durante a disciplina de Desenvolvimento Web.
-
-### 💼 Portfólio Web
-
-Projeto acadêmico voltado para construção de páginas web.
+### 📚 [Organizador de Estudos](link)
+App para ajudar alunos com dificuldade de rotina a organizar os estudos (Bootcamp II).
+`Python`
 
 ---
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=renasrenas2&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renasrenas2&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
----
-
-## 📫 Contato
-
-📧 [renato.moreira.faria@gmail.com](mailto:renato.moreira.faria@gmail.com)
-
-🔗 github.com/renasrenas2
-
----
-
-<p align="center">
-  <i>Construindo conhecimento, desenvolvendo projetos e evoluindo constantemente.</i>
-</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# 💻 Tech Stack:
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=renasrenas2&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=renasrenas2&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=renasrenas2&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=renasrenas2&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📖 Estudando agora
+Testes automatizados · Docker · Arquitetura de APIs
