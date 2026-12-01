@@ -13,25 +13,20 @@ Gosto de construir APIs e sistemas web completos, do banco de dados ao front-end
 **Back-end:** Python · Django · Django REST Framework · FastAPI
 **Front-end:** React · JavaScript · HTML · CSS
 **Banco de dados:** SQL (PostgreSQL/MySQL — ajuste)
-**Cloud e ferramentas:** AWS · Git · GitHub · VS Code
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 🌊 [Monitoramento Hidrológico](link)
+### 🌊 [Monitoramento Hidrológico](https://github.com/vitorhngo/monitoramento-hidrologico-fullstack)
 Sistema full stack para [o que ele monitora / para quem].
-`Python` `Django/FastAPI` `React` `SQL` — **Minha parte:** [back-end, API, modelagem do banco...]
+`Python` `Django/FastAPI` `React` `SQL`
 
-### 🔌 [API REST com Django](link)
-API com [autenticação, CRUD, filtros...] seguindo boas práticas REST.
+### 🔌 [API REST com Django](https://github.com/renasrenas2/Projeto-Django-2---API)
+API com [autenticação, CRUD, filtros] seguindo boas práticas REST.
 `Django REST Framework` `SQL`
 
-### ☁️ [FastAPI + React na AWS](link)
-Aplicação com back-end em FastAPI e front-end em React, com deploy na AWS.
-`FastAPI` `React` `AWS`
-
-### 📚 [Organizador de Estudos](link)
+### 📚 [Organizador de Estudos](https://github.com/renasrenas2/organizador-estudos)
 App para ajudar alunos com dificuldade de rotina a organizar os estudos (Bootcamp II).
 `Python`
 
